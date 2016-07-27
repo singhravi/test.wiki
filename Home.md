@@ -1,7 +1,8 @@
-# **Application Development Architecture based on TOGAF**
+**Application Development Architecture based on TOGAF**
+
 **The generally accepted areas of concern for the security architect are:**
 
-    * Authentication: The substantiation of the identity of a person or entity related to the enterprise or system in some way.
+* Authentication: The substantiation of the identity of a person or entity related to the enterprise or system in some way.
 *     Authorization: The definition and enforcement of permitted capabilities for a person or entity whose identity has been established.
 *     Audit: The ability to provide forensic data attesting that the systems have been used in accordance with stated security policies.
 *     Assurance: The ability to test and prove that the enterprise architecture has the security attributes required to uphold the stated security policies.
