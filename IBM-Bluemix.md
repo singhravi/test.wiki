@@ -67,3 +67,10 @@ After the command line interfaces are installed, you can get started:
 
     RS-NodeApp.mybluemix.net
 ***
+## Bluemix online course links
+https://developer.ibm.com/courses/
+https://www.ibm.com/developerworks/learn/java/index.html
+https://www.ibm.com/developerworks/learn/cloud/index.html
+https://developer.ibm.com/courses/all-courses/cloud-app-developer-cert-prep/
+https://developer.ibm.com/courses/all-courses/optimize-java-apps-on-ibm-cloud/
+https://developer.ibm.com/courses/
