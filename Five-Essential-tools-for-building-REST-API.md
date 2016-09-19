@@ -7,6 +7,7 @@ Use cURL, Burp, Fiddler, Postman, RestClient, Wireshark
 
 # Performance Testing
 loader.io, biltz.io, gatling.io, jmeter
+Load, soak and stress testing for performance of the application
 # Monitoring
 Logging, Instrumentation and Diagnostics  
 ## Logging into text file, database, cloud service with suitable and configurable log level. 
