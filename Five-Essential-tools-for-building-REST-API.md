@@ -1,8 +1,11 @@
-# Reference - http://www.essentialresttools.net/
+# Reference - http://www.essentialresttools.net/  
+Apigee - https://login.apigee.com/login  
 # Collaborative Design
 Use APIary Blueprint, Swagger and RAML
 # Testing
-Use POSTMAN, cURL
+Use POSTMAN, cURL  
+SSL, Caching, DNS
+
 # HTTP
 Use cURL, Burp, Fiddler, Postman, RestClient, Wireshark  
 
