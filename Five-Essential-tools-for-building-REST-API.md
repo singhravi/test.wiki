@@ -1,5 +1,5 @@
 # Collaborative Design
-USe APIary Blueprint, Swagger and RAML
+Use APIary Blueprint, Swagger and RAML
 # Testing
 Use POSTMAN
 # HTTP
