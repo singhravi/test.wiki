@@ -1,4 +1,11 @@
-Performance test planning
+\:loop 
+echo "starting load test run"  
+curl -X PUT -H loaderio-auth: authvalue" https://api.test.spider/v1/  
+echo "waiting for 1 minute"  
+timeout t/60  
+goto loop  
+
+# Performance test planning
     * Volume Projection
     * Load Calculation    
         * Peak Day Calculation    
