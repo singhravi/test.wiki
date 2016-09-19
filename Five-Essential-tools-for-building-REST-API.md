@@ -1,9 +1,9 @@
 # Collaborative Design
 Use APIary Blueprint, Swagger and RAML
 # Testing
-Use POSTMAN
+Use POSTMAN, cURL
 # HTTP
-Use Burp, Fiddler, Postman, RestClient, Wireshark  
+Use cURL, Burp, Fiddler, Postman, RestClient, Wireshark  
 
 # Performance Testing
 loader.io, biltz.io, gatling.io, jmeter
