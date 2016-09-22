@@ -1,4 +1,8 @@
 # Reference - http://www.essentialresttools.net/  
+# Examples 
+http://websystique.com/springmvc/spring-mvc-4-restful-web-services-crud-example-resttemplate/ 
+What exactly is REST - http://stackoverflow.com/questions/671118/what-exactly-is-restful-programming
+
 Apigee - https://login.apigee.com/login  
 # Collaborative Design
 Use APIary Blueprint, Swagger and RAML
