@@ -1,3 +1,11 @@
+# Deploy Springboot based application into Bluemix 
+- http://ryanjbaxter.com/2015/02/02/deploying-spring-boot-apps-to-bluemix-with-spring-cloud-connectors/  
+# Build REST API with Springboot
+http://ryanjbaxter.com/2014/12/17/building-rest-apis-with-spring-boot/ 
+# RESTful API -
+http://www.restapitutorial.com/ 
+# Common Application Properties of Springboot  
+http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html  
 # Cloudfoundary CLI document page link
 http://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html
 # Bluemix Documentation
